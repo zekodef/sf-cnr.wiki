@@ -1,7 +1,5 @@
 SF-CNR Wiki Home
 
-***
-
 Official home of the SF-CNR Server Wiki
 Server and scripting documentation
 
