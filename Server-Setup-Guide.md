@@ -57,9 +57,9 @@ FileManager 	1.5 	JaTochNietDan/SA-MP-FileManager
 
 4.0 Load all database migrations (aka schemas)
 
-    Go to gamemodes/irresistible/config/migrations/cnr/
-    Load phpMyAdmin or the MySQL CLI because you will need to be able import/run SQL files
-    Run each .sql file one by one, ordered by the earliest date created (files are formatted as date_server_description.sql)
+1. Go to gamemodes/irresistible/config/migrations/cnr/
+2. Load phpMyAdmin or the MySQL CLI because you will need to be able import/run SQL files
+3. Run each .sql file one by one, ordered by the earliest date created (files are formatted as date_server_description.sql)
     If there is an error running a specific migration SQL file, then maybe you have already loaded it otherwise redo the steps
 
 5.0 Configure server.cfg
