@@ -68,10 +68,3 @@ A sample is provided automatically. The key things you want:
 1. If you make any changes to your player count, make sure you change #define MAX_PLAYERS in /gamemodes/sf-cnr.pwn to whatever.
 2. maxnpc at the moment is set to 210 which is the maximum the server uses. Your maxplayers should be 210 + [your player count]
 3. Load filterscript sampcac_testscript if you wish to enable the SA-MP CAC (3rd party) Anti-Cheat.
-
-Pages 2
-
-    Home
-    Server Setup Guide
-
-Clone this wiki locally
