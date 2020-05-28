@@ -49,10 +49,10 @@ FileManager 	1.5 	JaTochNietDan/SA-MP-FileManager
 
 3.1 Debug Mode
 
-    Debug mode can be turned on by having #define DEBUG_MODE at the top of gamemodes/sf-cnr.pwn
-    Debug mode prevents maintainence queries from running during the startup, which are lengthy consuming.
-    Debug mode prevents also player objects from being loaded to the server, improving compile time.
-    Debug mode enables the d3 parameter on the compiler automatically so crashdetect can pickup any errors.
+* Debug mode can be turned on by having #define DEBUG_MODE at the top of gamemodes/sf-cnr.pwn
+* Debug mode prevents maintainence queries from running during the startup, which are lengthy consuming.
+* Debug mode prevents also player objects from being loaded to the server, improving compile time.
+* Debug mode enables the d3 parameter on the compiler automatically so crashdetect can pickup any errors.
 
 4.0 Load all database migrations (aka schemas)
 
@@ -65,9 +65,9 @@ FileManager 	1.5 	JaTochNietDan/SA-MP-FileManager
 
 A sample is provided automatically. The key things you want:
 
-    If you make any changes to your player count, make sure you change #define MAX_PLAYERS in /gamemodes/sf-cnr.pwn to whatever.
-    maxnpc at the moment is set to 210 which is the maximum the server uses. Your maxplayers should be 210 + [your player count]
-    Load filterscript sampcac_testscript if you wish to enable the SA-MP CAC (3rd party) Anti-Cheat.
+1. If you make any changes to your player count, make sure you change #define MAX_PLAYERS in /gamemodes/sf-cnr.pwn to whatever.
+2. maxnpc at the moment is set to 210 which is the maximum the server uses. Your maxplayers should be 210 + [your player count]
+3. Load filterscript sampcac_testscript if you wish to enable the SA-MP CAC (3rd party) Anti-Cheat.
 
 Pages 2
 
