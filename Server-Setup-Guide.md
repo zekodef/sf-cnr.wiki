@@ -3,8 +3,8 @@ SF-CNR Server Setup Guide
 The setup guide is aimed to be as concise and simple as possible. It requires you to have very programming/logic skills.
 1. Clone the repository
 
-   1. Download a fresh install of SA-MP 0.3.7 (latest) server at www.sa-mp.com
-   2. Clone the repository into your fresh SA-MP server directory.
+   Download a fresh install of SA-MP 0.3.7 (latest) server at www.sa-mp.com
+   Clone the repository into your fresh SA-MP server directory.
 
 2. Install all required includes and plugins
 
