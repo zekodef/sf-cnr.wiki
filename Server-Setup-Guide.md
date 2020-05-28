@@ -39,6 +39,7 @@ MapAndreas 	v1.2.1 	philip1337/samp-plugin-mapandreas
 TPoker 	latest 	* included in repository
 MerRandom 	v2.1 	cyber_punk/MerRandom
 FileManager 	1.5 	JaTochNietDan/SA-MP-FileManager
+
 3.0 Configure SF-CNR
 3.1 Configure database settings
 
